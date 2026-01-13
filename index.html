@@ -50,30 +50,6 @@
     100% { transform: translate(-50%, -50%) rotate(360deg); }
   }
 
-  /* Social Media Section */
-  #social {
-    background: linear-gradient(135deg, #ff9a2b, #ff3d70, #6a11cb);
-    color: #fff;
-    border-radius: 10px;
-    padding: 15px;
-    height: calc(100vh - 80px);
-    overflow-y: auto;
-  }
-
-  #social h2 {
-    text-align: center;
-    font-size: 20px;
-    margin-bottom: 10px;
-  }
-  #social h3 {
-    font-size: 16px;
-    margin-top: 10px;
-  }
-  #social p, #social ul {
-    font-size: 13px;
-    line-height: 1.5;
-  }
-
   /* Bottom Navigation */
   .bottom-nav {
     position: fixed;
@@ -127,11 +103,36 @@
     font-size: 18px;
     margin: 0;
   }
+
+  /* MeetUp Section Fullscreen Gradient & Scroll */
+  #social {
+    background: linear-gradient(135deg, #ff9a2b, #ff3d70, #6a11cb);
+    color: #fff;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
+    padding: 30px 20px;
+  }
+
+  #social h2 { text-align: center; font-size: 24px; margin-bottom: 15px; }
+  #social h3 { font-size: 16px; margin-top: 15px; }
+  #social p, #social ul { font-size: 14px; line-height: 1.5; margin-top: 8px; }
+  #social ul { padding-left: 20px; }
+  #social .icons {
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:20px;
+  }
+  #social .icons i {
+    font-size:22px;
+    color:#222; /* darker shallow color */
+  }
+
 </style>
 </head>
 <body>
 
-<!-- Sections with iframe + loader -->
+<!-- Sections -->
 <div id="dashboard" class="section active">
   <div class="loader"></div>
   <iframe src="https://edumateai-dashboard.vercel.app/" onload="this.previousElementSibling.style.display='none'"></iframe>
@@ -147,37 +148,37 @@
   <iframe src="https://edumateai2025-del.github.io/edumateai-games-store/" onload="this.previousElementSibling.style.display='none'"></iframe>
 </div>
 
+<!-- MeetUp Info Section -->
 <div id="social" class="section">
-  <h2>MeetUp by EduMateAI</h2>
-
+  <h2>MeetUp by Lenovox AI</h2>
+  
+  <h3>Launch Date:</h3>
+  <p>December 16, 2026</p>
+  
   <h3>Introduction</h3>
-  <p><strong>MeetUp by EduMateAI</strong> is designed to revolutionize the way students interact, collaborate, and share knowledge online. Launching on <strong>December 18, 2026</strong>, MeetUp is a secure, educational hub tailored for learners worldwide.</p>
-
-  <h3>Concept and Purpose</h3>
-  <p>MeetUp creates a <strong>community-driven learning space</strong> that encourages collaboration, innovation, and knowledge-sharing. It integrates seamlessly with EduMateAI features such as <strong>AI Chat</strong>, <strong>Games</strong>, and <strong>Dashboard</strong>.</p>
-
-  <h3>How MeetUp Helps Students</h3>
+  <p>MeetUp is a secure, collaborative social media platform under Lenovox AI. It’s designed for students to interact, share knowledge, and collaborate worldwide.</p>
+  
+  <h3>Purpose & Usefulness</h3>
   <ul>
-    <li><strong>Collaborative Learning:</strong> Form study groups and share notes.</li>
-    <li><strong>Resource Sharing:</strong> Upload study guides and educational videos.</li>
-    <li><strong>AI Assistance:</strong> AI tools summarize discussions and suggest content.</li>
-    <li><strong>Motivation & Engagement:</strong> Gamified features encourage participation.</li>
+    <li>Collaborative Learning: Form study groups, share notes and projects.</li>
+    <li>Resource Sharing: Upload study guides, videos, and educational content.</li>
+    <li>AI Assistance: AI tools summarize discussions and suggest relevant content.</li>
+    <li>Motivation & Engagement: Gamified features encourage participation.</li>
   </ul>
-
-  <h3>Privacy & Security</h3>
+  
+  <h3>Security & Privacy</h3>
   <ul>
-    <li><strong>Encrypted Communication:</strong> Protects messages and posts.</li>
-    <li><strong>Safe Environment:</strong> Moderated content ensures respectfulness.</li>
-    <li><strong>Data Protection:</strong> No sharing without consent.</li>
-    <li><strong>Parental & Educational Oversight:</strong> Optional monitoring for younger students.</li>
+    <li>Encrypted Communication: Messages and posts are protected.</li>
+    <li>Safe Environment: Moderated content ensures respectful interaction.</li>
+    <li>Data Protection: No sharing without consent.</li>
+    <li>Parental & Educational Oversight: Optional monitoring for younger students.</li>
   </ul>
-
-  <h3>Conclusion</h3>
-  <p>MeetUp is a <strong>future-focused learning community</strong>, providing a secure, collaborative space for students to grow academically and socially.</p>
 </div>
 
+<!-- Settings Section -->
 <div id="settings" class="section">
-  <p>Settings link</p>
+  <div class="loader"></div>
+  <iframe src="https://lenovox-ai-settings.vercel.app/" onload="this.previousElementSibling.style.display='none'"></iframe>
 </div>
 
 <!-- Bottom Navigation -->
@@ -222,4 +223,4 @@
 </script>
 
 </body>
-  </html>
+</html>
